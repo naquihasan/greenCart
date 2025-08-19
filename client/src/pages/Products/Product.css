@@ -1,0 +1,6 @@
+.product-list{
+    padding: 32px 140px;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap:20px;
+}
